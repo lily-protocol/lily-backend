@@ -1,0 +1,65 @@
+{
+  "agents": [
+    {
+      "id": "agentlily_00fbda_000",
+      "name": "Lwren Agent",
+      "description": "Auto-generated test agent for settlement, payments.",
+      "walletAddress": "GLWREN00000000000000000000000000000000000000000000000000",
+      "status": "paused",
+      "capabilities": [
+        "settlement",
+        "payments"
+      ],
+      "createdAt": "2026-05-19T00:00:00.000Z"
+    },
+    {
+      "id": "agentlily_09959d_001",
+      "name": "Vbpa Agent",
+      "description": "Auto-generated test agent for payments, settlement.",
+      "walletAddress": "GVBPA000000000000000000000000000000000000000000000000000",
+      "status": "active",
+      "capabilities": [
+        "payments",
+        "settlement"
+      ],
+      "createdAt": "2026-05-14T00:00:00.000Z"
+    },
+    {
+      "id": "agentlily_b16e38_002",
+      "name": "Opg Agent",
+      "description": "Auto-generated test agent for treasury-monitoring, compliance-checking, wallet-provisioning.",
+      "walletAddress": "GOPG0000000000000000000000000000000000000000000000000000",
+      "status": "paused",
+      "capabilities": [
+        "treasury-monitoring",
+        "compliance-checking",
+        "wallet-provisioning"
+      ],
+      "createdAt": "2026-05-21T00:00:00.000Z"
+    },
+    {
+      "id": "agentlily_d2677e_003",
+      "name": "Cylydc Agent",
+      "description": "Auto-generated test agent for settlement.",
+      "walletAddress": "GCYLYDC0000000000000000000000000000000000000000000000000",
+      "status": "active",
+      "capabilities": [
+        "settlement"
+      ],
+      "createdAt": "2026-05-16T00:00:00.000Z"
+    },
+    {
+      "id": "agentlily_6e9070_004",
+      "name": "Zox Agent",
+      "description": "Auto-generated test agent for wallet-provisioning, compliance-checking.",
+      "walletAddress": "GZOX0000000000000000000000000000000000000000000000000000",
+      "status": "paused",
+      "capabilities": [
+        "wallet-provisioning",
+        "compliance-checking"
+      ],
+      "createdAt": "2026-05-27T00:00:00.000Z"
+    }
+  ],
+  "total": 5
+}
